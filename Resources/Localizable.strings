@@ -1,0 +1,55 @@
+/* Localizable.strings — pt-BR */
+
+// MARK: - Auth
+"auth.login.title" = "Entrar";
+"auth.login.subtitle" = "Encontre restaurantes sem glúten em POA";
+"auth.email.placeholder" = "E-mail";
+"auth.password.placeholder" = "Senha";
+"auth.login.button" = "Entrar";
+"auth.signup.button" = "Criar conta";
+"auth.apple.button" = "Continuar com Apple";
+"auth.signup.title" = "Criar conta";
+"auth.signup.name.placeholder" = "Seu nome";
+"auth.signup.confirm_password.placeholder" = "Confirmar senha";
+"auth.signup.submit" = "Criar conta";
+"auth.already_have_account" = "Já tem conta? Entrar";
+"auth.no_account" = "Não tem conta? Criar";
+"auth.email_confirmation" = "Confirme seu e-mail para continuar.";
+"auth.forgot_password" = "Esqueci minha senha";
+
+// MARK: - Errors
+"error.generic" = "Algo deu errado. Tente novamente.";
+"error.network" = "Sem conexão. Verifique a internet.";
+"error.invalid_credentials" = "E-mail ou senha incorretos.";
+"error.email_taken" = "Este e-mail já está em uso.";
+"error.password_mismatch" = "As senhas não coincidem.";
+"error.location_denied" = "Permissão de localização negada.";
+
+// MARK: - Tabs
+"tab.map" = "Mapa";
+"tab.list" = "Lista";
+"tab.favorites" = "Favoritos";
+"tab.profile" = "Perfil";
+
+// MARK: - General
+"general.loading" = "Carregando…";
+"general.retry" = "Tentar novamente";
+"general.cancel" = "Cancelar";
+"general.save" = "Salvar";
+"general.done" = "Concluído";
+"general.close" = "Fechar";
+
+// MARK: - Restaurant
+"restaurant.dedicated_gf" = "Totalmente sem glúten";
+"restaurant.gf_menu" = "Cardápio GF";
+"restaurant.gf_options" = "Opções GF";
+"restaurant.verified" = "Verificado";
+"restaurant.distance_m" = "%d m";
+"restaurant.distance_km" = "%.1f km";
+"restaurant.no_rating" = "Sem avaliação";
+
+// MARK: - Review
+"review.write" = "Escrever avaliação";
+"review.rating" = "Nota";
+"review.body.placeholder" = "Conte sua experiência…";
+"review.visited_at" = "Data da visita";

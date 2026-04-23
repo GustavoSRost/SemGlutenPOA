@@ -1,0 +1,64 @@
+# Xcode
+*.pbxproj
+*.xcworkspace/
+*.xcodeproj/
+build/
+DerivedData/
+*.xcarchive
+*.app
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+*.xcconfig
+Package.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+*.podspec.lock
+
+# Carthage
+Carthage/
+*.resolved
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Runtime
+.env
+.env.local
+.env.*.local
+*.log
+
+# Dependencies
+node_modules/
+dist/
+.next/
+
+# OS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# Ruby (if using fastlane)
+fastlane/report.xml
+fastlane/screenshots/
+fastlane/test_output/
+
+# Debugging
+xcuserdata/
+*.xcuserdatad/
+*.xcodeproj/xcuserdata/
+*.playground
